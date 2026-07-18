@@ -42,7 +42,7 @@ vectorstore = Chroma.from_documents(
 
 retriever = RunnableLambda(vectorstore.similarity_search).bind(k=1)
 
-llm = ChatOllama(model="gemma3:270m ")
+llm = ChatOllama(model="gemma3:270m")
 
 message = """
 Answer this question using the provided context only.
